@@ -1,0 +1,13 @@
+# Compiled output
+1.6/Assemblies/*.dll
+1.6/Assemblies/*.pdb
+
+# Visual Studio
+.vs/
+Source/RWSCO/bin/
+Source/RWSCO/obj/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
