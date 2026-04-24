@@ -43,9 +43,9 @@ All faction names, unit names, and lore are original creative work. RWSCO is ins
 
 | Phase | Name | Status |
 |---|---|---|
-| 0 | Foundation | Planned |
-| 1 | Resources | Planned |
-| 2 | Factions & Races | Planned |
+| 0 | Foundation | Complete |
+| 1 | Resources | In Progress |
+| 2 | Factions & Races | In Progress |
 | 3 | Research Overhaul | Planned |
 | 4 | Buildings | Planned |
 | 5 | Combat Units | Planned |

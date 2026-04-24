@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  GNASHER — Vareth shock assault creature                     -->
+  <!-- ============================================================ -->
+
+  <ThingDef ParentName="AnimalThingBase">
+    <defName>RWSCO_Gnasher</defName>
+    <label>gnasher</label>
+    <description>A swift and aggressive bio-creature bred by the Vareth for shock assault. Cheap to maintain and easily replaced — exactly as the hive intends.</description>
+    <statBases>
+      <MoveSpeed>5.0</MoveSpeed>
+      <MarketValue>120</MarketValue>
+      <ComfyTemperatureMin>-15</ComfyTemperatureMin>
+      <ComfyTemperatureMax>45</ComfyTemperatureMax>
+    </statBases>
+    <graphicData>
+      <texPath>Units/Vareth/Gnasher</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.0, 1.0)</drawSize>
+    </graphicData>
+    <race>
+      <animal>true</animal>
+      <predator>true</predator>
+      <foodType>Carnivore</foodType>
+      <wildness>0.5</wildness>
+      <trainability>Intermediate</trainability>
+      <manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
+      <manhunterOnDamageChance>0.3</manhunterOnDamageChance>
+      <body>Animal_QuadrupedLow</body>
+      <baseBodySize>0.7</baseBodySize>
+      <baseHungerRate>0.35</baseHungerRate>
+      <petness>0.0</petness>
+      <lifeExpectancy>8</lifeExpectancy>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0.5</minAge>
+          <label>gnasher</label>
+          <soundAngry>Pawn_Animal_Scream</soundAngry>
+          <soundCall>Pawn_Animal_Scream</soundCall>
+        </li>
+      </lifeStageAges>
+      <soundMeleeHitPawn>Pawn_Melee_HumanlikeBody_MeleeHit</soundMeleeHitPawn>
+      <soundMeleeMiss>Pawn_Melee_Miss</soundMeleeMiss>
+      <soundDowned>Pawn_Animal_Scream</soundDowned>
+      <soundDeath>Pawn_Animal_Scream</soundDeath>
+    </race>
+    <tools>
+      <li>
+        <label>teeth</label>
+        <capacities>
+          <li>Bite</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.6</cooldownTime>
+        <armorPenetration>0.1</armorPenetration>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+      </li>
+      <li>
+        <label>claws</label>
+        <capacities>
+          <li>Scratch</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+        <armorPenetration>0.08</armorPenetration>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_Filth">
+        <filthDef>Filth_Blood</filthDef>
+        <filthLeaveChance>70</filthLeaveChance>
+        <filthRate>1</filthRate>
+      </li>
+    </comps>
+  </ThingDef>
+
+
+  <!-- ============================================================ -->
+  <!--  GNASHER PawnKindDef — for faction raid groups               -->
+  <!-- ============================================================ -->
+
+  <PawnKindDef>
+    <defName>RWSCO_GnasherPawnKind</defName>
+    <label>gnasher</label>
+    <race>RWSCO_Gnasher</race>
+    <defaultFactionType>RWSCO_Vareth</defaultFactionType>
+    <combatPower>50</combatPower>
+    <isFighter>true</isFighter>
+    <canBeSapper>false</canBeSapper>
+  </PawnKindDef>
+
+</Defs>

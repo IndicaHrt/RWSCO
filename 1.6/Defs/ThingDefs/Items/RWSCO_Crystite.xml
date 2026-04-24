@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>RWSCO_Crystite</defName>
+    <label>crystite</label>
+    <description>Dense crystalline ore common across the rim. The primary construction material for all RWSCO faction technology.</description>
+    <graphicData>
+      <texPath>Resources/CrystiteChunk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>3.5</MarketValue>
+      <Mass>0.6</Mass>
+    </statBases>
+    <stackLimit>75</stackLimit>
+    <tradeTags>
+      <li>Exotic</li>
+    </tradeTags>
+  </ThingDef>
+
+</Defs>

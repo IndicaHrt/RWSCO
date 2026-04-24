@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  IRONKIN — Industrial Military                               -->
+  <!-- ============================================================ -->
+  <FactionDef>
+    <defName>RWSCO_Ironkin</defName>
+    <label>Ironkin</label>
+    <description>An industrial military civilization whose cities are fortress-factories. The Ironkin advance with mechanized forces that are slow, durable, and overwhelming. They respect strength, and may be persuaded to ally with a colony that proves its worth.</description>
+    <pawnSingular>Laborer</pawnSingular>
+    <pawnsPlural>Laborers</pawnsPlural>
+    <techLevel>Spacer</techLevel>
+    <colorDef>RWSCO_IronkinPrimary</colorDef>
+    <factionNameMaker>RWSCO_IronkinFactionNames</factionNameMaker>
+    <settlementNameMaker>RWSCO_IronkinSettlementNames</settlementNameMaker>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>3</maxCountAtGameStart>
+    <permanentEnemy>false</permanentEnemy>
+    <mustStartOneEnemy>false</mustStartOneEnemy>
+    <naturalColonyGoodwill>
+      <min>-100</min>
+      <max>-100</max>
+    </naturalColonyGoodwill>
+    <settlementGenerationWeights>
+      <li>
+        <biome>TemperateForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>BorealForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Desert</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Tundra</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>AridShrubland</biome>
+        <weight>1</weight>
+      </li>
+    </settlementGenerationWeights>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <li>
+            <kind>RWSCO_IronkinLaborer</kind>
+            <weight>1</weight>
+            <minCount>2</minCount>
+          </li>
+        </options>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+
+  <!-- ============================================================ -->
+  <!--  AETHORI — Ancient Psionic Order                             -->
+  <!-- ============================================================ -->
+  <FactionDef>
+    <defName>RWSCO_Aethori</defName>
+    <label>Aethori</label>
+    <description>An ancient psionic order whose mastery of energy manipulation borders on the metaphysical. Aethori strike forces appear without warning, inflict maximum damage, and withdraw before reinforcements arrive. Those who earn their trust may find an unlikely ally.</description>
+    <pawnSingular>Architect</pawnSingular>
+    <pawnsPlural>Architects</pawnsPlural>
+    <techLevel>Spacer</techLevel>
+    <colorDef>RWSCO_AethoriPrimary</colorDef>
+    <factionNameMaker>RWSCO_AethoriFactionNames</factionNameMaker>
+    <settlementNameMaker>RWSCO_AethoriSettlementNames</settlementNameMaker>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>3</maxCountAtGameStart>
+    <permanentEnemy>false</permanentEnemy>
+    <mustStartOneEnemy>false</mustStartOneEnemy>
+    <naturalColonyGoodwill>
+      <min>-100</min>
+      <max>-100</max>
+    </naturalColonyGoodwill>
+    <settlementGenerationWeights>
+      <li>
+        <biome>TemperateForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>BorealForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Desert</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Tundra</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>AridShrubland</biome>
+        <weight>1</weight>
+      </li>
+    </settlementGenerationWeights>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <li>
+            <kind>RWSCO_AethoriArchitect</kind>
+            <weight>1</weight>
+            <minCount>2</minCount>
+          </li>
+        </options>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+
+  <!-- ============================================================ -->
+  <!--  VARETH — Bio-Organic Swarm                                  -->
+  <!-- ============================================================ -->
+  <FactionDef>
+    <defName>RWSCO_Vareth</defName>
+    <label>Vareth</label>
+    <description>A bio-organic swarm directed by Hive Controllers who give coordination to what would otherwise be feral creatures. Vareth raids begin with a probing swarm followed by a deliberate surge. Killing the Hive Controller during a raid breaks coordination and scatters the swarm.</description>
+    <pawnSingular>Drone</pawnSingular>
+    <pawnsPlural>Drones</pawnsPlural>
+    <techLevel>Spacer</techLevel>
+    <colorDef>RWSCO_VarethPrimary</colorDef>
+    <factionNameMaker>RWSCO_VarethFactionNames</factionNameMaker>
+    <settlementNameMaker>RWSCO_VarethSettlementNames</settlementNameMaker>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>3</maxCountAtGameStart>
+    <permanentEnemy>false</permanentEnemy>
+    <mustStartOneEnemy>false</mustStartOneEnemy>
+    <naturalColonyGoodwill>
+      <min>-100</min>
+      <max>-100</max>
+    </naturalColonyGoodwill>
+    <settlementGenerationWeights>
+      <li>
+        <biome>TemperateForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>BorealForest</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Desert</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>Tundra</biome>
+        <weight>1</weight>
+      </li>
+      <li>
+        <biome>AridShrubland</biome>
+        <weight>1</weight>
+      </li>
+    </settlementGenerationWeights>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <li>
+            <kind>RWSCO_VarethDrone</kind>
+            <weight>1</weight>
+            <minCount>2</minCount>
+          </li>
+          <li>
+            <kind>RWSCO_GnasherPawnKind</kind>
+            <weight>2</weight>
+          </li>
+        </options>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+</Defs>

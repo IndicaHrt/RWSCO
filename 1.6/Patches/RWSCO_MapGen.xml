@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    Patches the vanilla "Standard" MapGeneratorDef to scatter RWSCO_CrystiteRock
+    and RWSCO_XenogasGeyser during standard colony map generation.
+
+    ASSUMPTION: The standard colony map generator defName is "Standard". This is
+    correct for vanilla RimWorld 1.6. If a future patch renames it, update the
+    xpath predicate below.
+
+    Crystite rock: count 4, minSpacing 30 — rarer than steel but still findable;
+    players should expect 3-4 veins on a typical map.
+
+    Xenogas geyser: count 2, minSpacing 60 — rare and strategic, like steam geysers.
+    The actual number that appear per map will often be 1 due to spacing constraints
+    on smaller maps, which is intentional.
+  -->
+
+  <!-- Add RWSCO_CrystiteRock scatter step to the Standard map generator -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MapGeneratorDef[defName="Standard"]/genSteps</xpath>
+    <value>
+      <li Class="GenStep_ScatterThings">
+        <thingDef>RWSCO_CrystiteRock</thingDef>
+        <count>4</count>
+        <minSpacing>30</minSpacing>
+        <nearPlayerStart>false</nearPlayerStart>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Add RWSCO_XenogasGeyser scatter step to the Standard map generator -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MapGeneratorDef[defName="Standard"]/genSteps</xpath>
+    <value>
+      <li Class="GenStep_ScatterThings">
+        <thingDef>RWSCO_XenogasGeyser</thingDef>
+        <count>2</count>
+        <minSpacing>60</minSpacing>
+        <nearPlayerStart>false</nearPlayerStart>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

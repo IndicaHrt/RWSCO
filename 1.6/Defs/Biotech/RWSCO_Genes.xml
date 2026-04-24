@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  IRONKIN Genes                                               -->
+  <!-- ============================================================ -->
+
+  <!-- Reinforced Skeleton: tankier but slower -->
+  <GeneDef>
+    <defName>RWSCO_Gene_ReinforcedSkeleton</defName>
+    <label>reinforced skeleton</label>
+    <labelShortAdj>reinforced</labelShortAdj>
+    <description>This individual's skeletal structure has been biologically reinforced, granting exceptional durability under physical punishment. Dense bone and cartilage composites absorb impacts that would cripple an ordinary human — at the cost of raw speed.</description>
+    <iconPath>Genes/Gene_ReinforcedSkeleton</iconPath>
+    <displayCategory>Robustness</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MaxHitPoints>40</MaxHitPoints>
+    </statOffsets>
+    <statFactors>
+      <MoveSpeed>0.85</MoveSpeed>
+    </statFactors>
+  </GeneDef>
+
+  <!-- Pain Suppression (Partial): reduced pain, some metabolic cost -->
+  <GeneDef>
+    <defName>RWSCO_Gene_PainSuppression_Partial</defName>
+    <label>pain suppression (partial)</label>
+    <labelShortAdj>pain-dulled</labelShortAdj>
+    <description>Biological modifications dull this individual's pain response, allowing them to fight through injuries that would incapacitate others. The suppression is incomplete — severe wounds still register — but the threshold is meaningfully higher.</description>
+    <iconPath>Genes/Gene_PainSuppression_Partial</iconPath>
+    <displayCategory>Robustness</displayCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statFactors>
+      <PainFactor>0.7</PainFactor>
+    </statFactors>
+  </GeneDef>
+
+  <!-- Construction Aptitude: innate skill boost for building -->
+  <GeneDef>
+    <defName>RWSCO_Gene_ConstructionAptitude</defName>
+    <label>construction aptitude</label>
+    <labelShortAdj>construction-apt</labelShortAdj>
+    <description>Generations of industrial culture have produced biological adaptations that manifest as an intuitive grasp of structural assembly. This individual learns construction techniques faster and executes them more precisely than baseline humans.</description>
+    <iconPath>Genes/Gene_ConstructionAptitude</iconPath>
+    <displayCategory>Skills</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <skillGains>
+      <Construction>4</Construction>
+    </skillGains>
+  </GeneDef>
+
+
+  <!-- ============================================================ -->
+  <!--  AETHORI Genes                                               -->
+  <!-- ============================================================ -->
+
+  <!-- Psionic Sensitivity: heightened psychic resonance -->
+  <GeneDef>
+    <defName>RWSCO_Gene_PsionicSensitivity</defName>
+    <label>psionic sensitivity</label>
+    <labelShortAdj>psionic</labelShortAdj>
+    <description>Centuries of selective cultivation have refined this lineage's psychic sensitivity beyond baseline human range. Psionic phenomena affect them more powerfully — for good and ill — and their own psionic expressions are proportionally amplified.</description>
+    <iconPath>Genes/Gene_PsionicSensitivity</iconPath>
+    <displayCategory>Psionics</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <statFactors>
+      <PsychicSensitivity>1.3</PsychicSensitivity>
+    </statFactors>
+  </GeneDef>
+
+  <!-- Reduced Metabolic Needs: efficient calorie use -->
+  <GeneDef>
+    <defName>RWSCO_Gene_ReducedFoodNeed</defName>
+    <label>reduced metabolic needs</label>
+    <labelShortAdj>low-metabolism</labelShortAdj>
+    <description>This individual's metabolic processes run lean, converting nutrition to energy with unusual efficiency. They require substantially less food than baseline humans to sustain the same activity level.</description>
+    <iconPath>Genes/Gene_ReducedFoodNeed</iconPath>
+    <displayCategory>Metabolism</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>1</biostatMet>
+    <statFactors>
+      <HungerRateMultiplier>0.6</HungerRateMultiplier>
+    </statFactors>
+  </GeneDef>
+
+  <!-- Research Aptitude: innate intellectual skill boost -->
+  <GeneDef>
+    <defName>RWSCO_Gene_ResearchAptitude</defName>
+    <label>research aptitude</label>
+    <labelShortAdj>research-apt</labelShortAdj>
+    <description>An innate capacity for abstract reasoning and pattern synthesis makes this individual a natural researcher. Complex theoretical frameworks come intuitively, and they retain technical knowledge with exceptional clarity.</description>
+    <iconPath>Genes/Gene_ResearchAptitude</iconPath>
+    <displayCategory>Skills</displayCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+    </skillGains>
+  </GeneDef>
+
+
+  <!-- ============================================================ -->
+  <!--  VARETH Genes                                                -->
+  <!-- ============================================================ -->
+
+  <!-- Rapid Healing: accelerated immune and recovery response -->
+  <GeneDef>
+    <defName>RWSCO_Gene_RapidHealing</defName>
+    <label>rapid healing</label>
+    <labelShortAdj>fast-healing</labelShortAdj>
+    <description>The Vareth hive's biological engineering has accelerated this individual's immune cascade and cellular repair rate. Wounds close faster, infections are suppressed aggressively, and recovery from illness is significantly shortened.</description>
+    <iconPath>Genes/Gene_RapidHealing</iconPath>
+    <displayCategory>Robustness</displayCategory>
+    <displayOrderInCategory>30</displayOrderInCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statFactors>
+      <ImmunityGainSpeed>1.4</ImmunityGainSpeed>
+    </statFactors>
+    <hediffGiversCannotGive>
+      <li>Flu</li>
+      <li>Plague</li>
+    </hediffGiversCannotGive>
+  </GeneDef>
+
+  <!-- Elevated Aggression: melee damage boost; disposition toward violence -->
+  <GeneDef>
+    <defName>RWSCO_Gene_ElevatedAggression</defName>
+    <label>elevated aggression</label>
+    <labelShortAdj>aggressive</labelShortAdj>
+    <description>Elevated neurochemical aggression triggers make this individual more effective in close combat. Reaction times sharpen, force output increases, and inhibitions against violence are lowered. The hive uses this as a feature, not a flaw.</description>
+    <iconPath>Genes/Gene_ElevatedAggression</iconPath>
+    <displayCategory>Violence</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <statFactors>
+      <MeleeDamageFactor>1.2</MeleeDamageFactor>
+    </statFactors>
+  </GeneDef>
+
+  <!-- Hive Sense: subtle coordination benefit; flavor gene with minor social bonus -->
+  <GeneDef>
+    <defName>RWSCO_Gene_HiveSense</defName>
+    <label>hive sense</label>
+    <labelShortAdj>hive-attuned</labelShortAdj>
+    <description>A low-grade biological signal network links this individual to nearby Vareth kin. The connection is not telepathy — more a persistent awareness of presence and intent. In practice it improves situational awareness and the ability to coordinate without speech.</description>
+    <iconPath>Genes/Gene_HiveSense</iconPath>
+    <displayCategory>Special</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <statOffsets>
+      <SocialImpact>0.05</SocialImpact>
+    </statOffsets>
+  </GeneDef>
+
+
+  <!-- ============================================================ -->
+  <!--  MECHLINK Genes (Biotech — requires Mechanitor system)       -->
+  <!-- ============================================================ -->
+
+  <!--
+    Both mechlink genes use geneClass Gene_Mechlink (vanilla Biotech class).
+    This grants the bearer a mechlink implant at pawn creation, making them
+    a Mechanitor with the default starting bandwidth pool.
+    bandwidthOffset stacks on top of the base mechlink bandwidth.
+  -->
+
+  <!-- Iron Commander Link — Ironkin Mechanitor bond -->
+  <GeneDef>
+    <defName>RWSCO_Gene_IronCommanderLink</defName>
+    <label>iron command link</label>
+    <labelShortAdj>command-linked</labelShortAdj>
+    <description>A biocybernetic neural implant grown into the gene sequence. Grants authority over Ironkin mechanoid units. The link is permanent and inseparable from the bearer's identity — removing it is fatal.</description>
+    <iconPath>Genes/Gene_IronCommanderLink</iconPath>
+    <displayCategory>Special</displayCategory>
+    <displayOrderInCategory>100</displayOrderInCategory>
+    <biostatCpx>5</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <geneClass>RimWorld.Gene_Mechlink</geneClass>
+    <bandwidthOffset>5</bandwidthOffset>
+  </GeneDef>
+
+  <!-- Aethori Overseer Link — Aethori Mechanitor resonance bond -->
+  <GeneDef>
+    <defName>RWSCO_Gene_AethoriOverseerLink</defName>
+    <label>overseer resonance link</label>
+    <labelShortAdj>resonance-linked</labelShortAdj>
+    <description>A resonance bond woven through the psionic pathways. Grants the Aethori Overseer command authority over Aethori energy constructs. The bond harmonizes with the bearer's existing psionic sensitivity, amplifying both capabilities.</description>
+    <iconPath>Genes/Gene_AethoriOverseerLink</iconPath>
+    <displayCategory>Special</displayCategory>
+    <displayOrderInCategory>101</displayOrderInCategory>
+    <biostatCpx>5</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <geneClass>RimWorld.Gene_Mechlink</geneClass>
+    <bandwidthOffset>5</bandwidthOffset>
+  </GeneDef>
+
+</Defs>

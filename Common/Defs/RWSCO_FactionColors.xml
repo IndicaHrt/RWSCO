@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Ironkin: dark burnt orange -->
+  <ColorDef>
+    <defName>RWSCO_IronkinPrimary</defName>
+    <label>Ironkin burnt orange</label>
+    <colorRGBA>(0.55, 0.30, 0.10, 1.0)</colorRGBA>
+  </ColorDef>
+
+  <!-- Aethori: deep blue-violet -->
+  <ColorDef>
+    <defName>RWSCO_AethoriPrimary</defName>
+    <label>Aethori deep blue</label>
+    <colorRGBA>(0.15, 0.20, 0.70, 1.0)</colorRGBA>
+  </ColorDef>
+
+  <!-- Vareth: deep purple -->
+  <ColorDef>
+    <defName>RWSCO_VarethPrimary</defName>
+    <label>Vareth deep purple</label>
+    <colorRGBA>(0.35, 0.10, 0.45, 1.0)</colorRGBA>
+  </ColorDef>
+
+</Defs>

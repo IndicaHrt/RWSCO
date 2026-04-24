@@ -49,6 +49,13 @@
 
   <ItemGroup>
     <Compile Include="Core\Bootstrap.cs" />
+    <Compile Include="Xenogas\CompXenogasConsumer.cs" />
+    <Compile Include="Xenogas\CompXenogasProducer.cs" />
+    <Compile Include="Xenogas\GameComponent_RWSCOXenogasNet.cs" />
+    <Compile Include="Xenogas\PlaceWorker_OnXenogasGeyser.cs" />
+    <Compile Include="Race\GameComponent_RWSCOPlayerRace.cs" />
+    <Compile Include="Race\Page_ChooseRWSCORace.cs" />
+    <Compile Include="Patches\Patch_InjectRacePage.cs" />
   </ItemGroup>
 
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

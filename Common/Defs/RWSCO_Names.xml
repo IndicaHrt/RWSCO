@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  IRONKIN Names                                               -->
+  <!-- ============================================================ -->
+
+  <RulePackDef>
+    <defName>RWSCO_IronkinFactionNames</defName>
+    <rulesStrings>
+      <li>r_factionName->The Iron Compact</li>
+      <li>r_factionName->Forge Order</li>
+      <li>r_factionName->Steel Bastion Collective</li>
+      <li>r_factionName->The Redoubt League</li>
+      <li>r_factionName->Iron Vanguard</li>
+    </rulesStrings>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>RWSCO_IronkinSettlementNames</defName>
+    <rulesStrings>
+      <li>r_settlementName->Iron Bastion</li>
+      <li>r_settlementName->Forge Point</li>
+      <li>r_settlementName->The Redoubt</li>
+      <li>r_settlementName->Hammer Gate</li>
+      <li>r_settlementName->Steel Hold</li>
+      <li>r_settlementName->Crucible Station</li>
+      <li>r_settlementName->The Iron Wall</li>
+      <li>r_settlementName->Burnmount</li>
+      <li>r_settlementName->Cinder Keep</li>
+      <li>r_settlementName->Anvil's Rest</li>
+      <li>r_settlementName->Slag Gate</li>
+      <li>r_settlementName->The Foundry</li>
+    </rulesStrings>
+  </RulePackDef>
+
+
+  <!-- ============================================================ -->
+  <!--  AETHORI Names                                               -->
+  <!-- ============================================================ -->
+
+  <RulePackDef>
+    <defName>RWSCO_AethoriFactionNames</defName>
+    <rulesStrings>
+      <li>r_factionName->The Aethori Conclave</li>
+      <li>r_factionName->Vael Kor Communion</li>
+      <li>r_factionName->The Luminara Order</li>
+      <li>r_factionName->Sorell Covenant</li>
+      <li>r_factionName->The Aethori Assembly</li>
+    </rulesStrings>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>RWSCO_AethoriSettlementNames</defName>
+    <rulesStrings>
+      <li>r_settlementName->Aethys Spire</li>
+      <li>r_settlementName->Vael Kor</li>
+      <li>r_settlementName->Luminara</li>
+      <li>r_settlementName->Sorell Gate</li>
+      <li>r_settlementName->Kalethi's Rest</li>
+      <li>r_settlementName->Erael Sanctum</li>
+      <li>r_settlementName->The Pale Crown</li>
+      <li>r_settlementName->Voruun Reach</li>
+      <li>r_settlementName->Sorvynn Hollow</li>
+      <li>r_settlementName->Aethys Crossing</li>
+      <li>r_settlementName->Lumen Hold</li>
+      <li>r_settlementName->The Quiet Star</li>
+    </rulesStrings>
+  </RulePackDef>
+
+
+  <!-- ============================================================ -->
+  <!--  VARETH Names                                                -->
+  <!-- ============================================================ -->
+
+  <RulePackDef>
+    <defName>RWSCO_VarethFactionNames</defName>
+    <rulesStrings>
+      <li>r_factionName->The Brood</li>
+      <li>r_factionName->Swarm of Gnash</li>
+      <li>r_factionName->The Festering</li>
+      <li>r_factionName->Hive Vareth</li>
+      <li>r_factionName->The Many</li>
+    </rulesStrings>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>RWSCO_VarethSettlementNames</defName>
+    <rulesStrings>
+      <li>r_settlementName->Broodmaw</li>
+      <li>r_settlementName->Slither Deep</li>
+      <li>r_settlementName->The Festering</li>
+      <li>r_settlementName->Gnash Hollow</li>
+      <li>r_settlementName->Spore Pit</li>
+      <li>r_settlementName->The Seeping</li>
+      <li>r_settlementName->Chitin Reach</li>
+      <li>r_settlementName->Gnur's Den</li>
+      <li>r_settlementName->Vetch Burrow</li>
+      <li>r_settlementName->The Crawling</li>
+      <li>r_settlementName->Muckhive</li>
+      <li>r_settlementName->Skaal's Pit</li>
+    </rulesStrings>
+  </RulePackDef>
+
+</Defs>

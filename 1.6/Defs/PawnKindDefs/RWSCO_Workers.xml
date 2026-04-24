@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  IRONKIN Workers                                             -->
+  <!-- ============================================================ -->
+
+  <!-- Ironkin Laborer — primary worker unit, construction & mining focus -->
+  <PawnKindDef>
+    <defName>RWSCO_IronkinLaborer</defName>
+    <label>Ironkin Laborer</label>
+    <race>Human</race>
+    <defaultFactionType>RWSCO_Ironkin</defaultFactionType>
+    <combatPower>35</combatPower>
+    <isFighter>false</isFighter>
+    <disabledWorkTags>
+      <li>Violent</li>
+      <li>Firefighting</li>
+    </disabledWorkTags>
+    <xenotype>RWSCO_Forgeborn</xenotype>
+    <skills>
+      <li>
+        <skill>Construction</skill>
+        <minLevel>6</minLevel>
+        <maxLevel>10</maxLevel>
+      </li>
+      <li>
+        <skill>Mining</skill>
+        <minLevel>5</minLevel>
+        <maxLevel>9</maxLevel>
+      </li>
+      <li>
+        <skill>Intellectual</skill>
+        <minLevel>2</minLevel>
+        <maxLevel>6</maxLevel>
+      </li>
+    </skills>
+    <!-- Placeholder apparel: base layers only until Phase 4 art is complete -->
+    <apparelRequired>
+      <li>Apparel_Pants</li>
+      <li>Apparel_CollarShirt</li>
+    </apparelRequired>
+  </PawnKindDef>
+
+  <!-- Ironkin Commander — Mechanitor variant; commands Ironkin mechanoid forces -->
+  <PawnKindDef>
+    <defName>RWSCO_IronkinCommander</defName>
+    <label>Iron Commander</label>
+    <race>Human</race>
+    <defaultFactionType>RWSCO_Ironkin</defaultFactionType>
+    <combatPower>35</combatPower>
+    <isFighter>false</isFighter>
+    <disabledWorkTags>
+      <li>Violent</li>
+      <li>Firefighting</li>
+    </disabledWorkTags>
+    <xenotype>RWSCO_ForgebornCommander</xenotype>
+    <skills>
+      <li>
+        <skill>Intellectual</skill>
+        <minLevel>5</minLevel>
+        <maxLevel>9</maxLevel>
+      </li>
+      <li>
+        <skill>Construction</skill>
+        <minLevel>3</minLevel>
+        <maxLevel>7</maxLevel>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+
+  <!-- ============================================================ -->
+  <!--  AETHORI Workers                                             -->
+  <!-- ============================================================ -->
+
+  <!-- Aethori Architect — psionic engineer; research and construction focus -->
+  <PawnKindDef>
+    <defName>RWSCO_AethoriArchitect</defName>
+    <label>Aethori Architect</label>
+    <race>Human</race>
+    <defaultFactionType>RWSCO_Aethori</defaultFactionType>
+    <combatPower>35</combatPower>
+    <isFighter>false</isFighter>
+    <disabledWorkTags>
+      <li>Violent</li>
+      <li>Firefighting</li>
+    </disabledWorkTags>
+    <xenotype>RWSCO_Luminate</xenotype>
+    <skills>
+      <li>
+        <skill>Intellectual</skill>
+        <minLevel>7</minLevel>
+        <maxLevel>12</maxLevel>
+      </li>
+      <li>
+        <skill>Construction</skill>
+        <minLevel>4</minLevel>
+        <maxLevel>8</maxLevel>
+      </li>
+      <li>
+        <skill>Mining</skill>
+        <minLevel>3</minLevel>
+        <maxLevel>7</maxLevel>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <!-- Aethori Overseer — Mechanitor variant; commands Aethori energy constructs -->
+  <PawnKindDef>
+    <defName>RWSCO_AethoriOverseer</defName>
+    <label>Aethori Overseer</label>
+    <race>Human</race>
+    <defaultFactionType>RWSCO_Aethori</defaultFactionType>
+    <combatPower>35</combatPower>
+    <isFighter>false</isFighter>
+    <disabledWorkTags>
+      <li>Violent</li>
+      <li>Firefighting</li>
+    </disabledWorkTags>
+    <xenotype>RWSCO_LuminateOverseer</xenotype>
+    <skills>
+      <li>
+        <skill>Intellectual</skill>
+        <minLevel>7</minLevel>
+        <maxLevel>12</maxLevel>
+      </li>
+      <li>
+        <skill>Research</skill>
+        <minLevel>4</minLevel>
+        <maxLevel>8</maxLevel>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+
+  <!-- ============================================================ -->
+  <!--  VARETH Workers                                              -->
+  <!-- ============================================================ -->
+
+  <!-- Vareth Drone — hive-linked laborer; hauling and mining focus -->
+  <PawnKindDef>
+    <defName>RWSCO_VarethDrone</defName>
+    <label>Vareth Drone</label>
+    <race>Human</race>
+    <defaultFactionType>RWSCO_Vareth</defaultFactionType>
+    <combatPower>35</combatPower>
+    <isFighter>false</isFighter>
+    <disabledWorkTags>
+      <li>Violent</li>
+      <li>Firefighting</li>
+    </disabledWorkTags>
+    <xenotype>RWSCO_Broodkin</xenotype>
+    <skills>
+      <li>
+        <skill>Mining</skill>
+        <minLevel>4</minLevel>
+        <maxLevel>8</maxLevel>
+      </li>
+      <li>
+        <skill>Hauling</skill>
+        <minLevel>6</minLevel>
+        <maxLevel>10</maxLevel>
+      </li>
+      <li>
+        <skill>Construction</skill>
+        <minLevel>3</minLevel>
+        <maxLevel>7</maxLevel>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+</Defs>
