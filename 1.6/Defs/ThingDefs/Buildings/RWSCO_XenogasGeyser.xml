@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Permanent world structure placed by map generation. NOT player-buildable.
+    Mirrors vanilla SteamGeyser: impassable, indestructible, no designation category.
+    1.6: ambient sound via CompProperties_AmbientSound, NOT soundAmbient field.
+  -->
+  <ThingDef>
+    <defName>RWSCO_XenogasGeyser</defName>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <label>xenogas geyser</label>
+    <description>A subsurface fissure that vents xenogas — a volatile energy-rich gas. Build a Xenogas Collector on this geyser to tap its output and feed it into the colony xenogas network. Xenogas cannot be moved or stored; it must be consumed as fast as it is produced.</description>
+    <graphicData>
+      <texPath>Buildings/XenogasGeyser</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <size>(1,1)</size>
+    <selectable>true</selectable>
+    <neverMultiSelect>true</neverMultiSelect>
+    <destroyable>false</destroyable>
+    <isSaveable>true</isSaveable>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_AmbientSound">
+        <sustainer>GeothermalGeyser_Ambience</sustainer>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

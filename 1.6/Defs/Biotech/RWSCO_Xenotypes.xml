@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ============================================================ -->
+  <!--  IRONKIN Xenotypes                                           -->
+  <!-- ============================================================ -->
+
+  <!-- Forgeborn — industrial workers; reinforced, slow -->
+  <XenotypeDef>
+    <defName>RWSCO_Forgeborn</defName>
+    <label>Forgeborn</label>
+    <description>Born into a culture of heavy industry, Forgeborn carry biological modifications that make them exceptionally resilient builders. Their reinforced frames absorb punishment that would cripple others, at the cost of speed.</description>
+    <iconPath>Genes/Xenotypes/Forgeborn</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>RWSCO_Gene_ReinforcedSkeleton</li>
+      <li>RWSCO_Gene_PainSuppression_Partial</li>
+      <li>RWSCO_Gene_ConstructionAptitude</li>
+    </genes>
+  </XenotypeDef>
+
+  <!-- Forgeborn Commander — same industrial base plus biocybernetic command link -->
+  <XenotypeDef>
+    <defName>RWSCO_ForgebornCommander</defName>
+    <label>Forgeborn Commander</label>
+    <description>An Iron Commander carries the same industrial modifications as a Laborer, plus a biocybernetic command link that bonds them to their mechanoid forces.</description>
+    <iconPath>Genes/Xenotypes/ForgebornCommander</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>RWSCO_Gene_ReinforcedSkeleton</li>
+      <li>RWSCO_Gene_PainSuppression_Partial</li>
+      <li>RWSCO_Gene_ConstructionAptitude</li>
+      <li>RWSCO_Gene_IronCommanderLink</li>
+    </genes>
+  </XenotypeDef>
+
+
+  <!-- ============================================================ -->
+  <!--  AETHORI Xenotypes                                           -->
+  <!-- ============================================================ -->
+
+  <!-- Luminate — psionic scholar; quick mind, fragile body -->
+  <XenotypeDef>
+    <defName>RWSCO_Luminate</defName>
+    <label>Luminate</label>
+    <description>The Aethori have cultivated psionic sensitivity for generations. Luminate are quicker and more perceptive than baseline humans, but physically frail — their strength lies in the mind, not the body.</description>
+    <iconPath>Genes/Xenotypes/Luminate</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>RWSCO_Gene_PsionicSensitivity</li>
+      <li>RWSCO_Gene_ReducedFoodNeed</li>
+      <li>RWSCO_Gene_ResearchAptitude</li>
+    </genes>
+  </XenotypeDef>
+
+  <!-- Luminate Overseer — psionic commander with overseer resonance link -->
+  <XenotypeDef>
+    <defName>RWSCO_LuminateOverseer</defName>
+    <label>Luminate Overseer</label>
+    <description>An Aethori Overseer carries the psionic refinements of the Luminate lineage, augmented by an overseer resonance link that lets them direct Aethori energy constructs.</description>
+    <iconPath>Genes/Xenotypes/LuminateOverseer</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>RWSCO_Gene_PsionicSensitivity</li>
+      <li>RWSCO_Gene_ReducedFoodNeed</li>
+      <li>RWSCO_Gene_ResearchAptitude</li>
+      <li>RWSCO_Gene_AethoriOverseerLink</li>
+    </genes>
+  </XenotypeDef>
+
+
+  <!-- ============================================================ -->
+  <!--  VARETH Xenotypes                                            -->
+  <!-- ============================================================ -->
+
+  <!-- Broodkin — hive-linked drone; fast healer, stronger in numbers -->
+  <XenotypeDef>
+    <defName>RWSCO_Broodkin</defName>
+    <label>Broodkin</label>
+    <description>Vareth Drones carry a biological link to their hive's coordination network. They heal quickly and can endure hardship, but individually they are less formidable than members of other factions — their power lies in numbers.</description>
+    <iconPath>Genes/Xenotypes/Broodkin</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>RWSCO_Gene_RapidHealing</li>
+      <li>RWSCO_Gene_ElevatedAggression</li>
+      <li>RWSCO_Gene_HiveSense</li>
+    </genes>
+  </XenotypeDef>
+
+</Defs>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="ResourceRockBase">
+    <defName>RWSCO_CrystiteRock</defName>
+    <label>crystite ore</label>
+    <description>A vein rich in crystalline crystite ore. Mine it to extract raw crystite.</description>
+    <graphicData>
+      <texPath>Terrain/Misc/CrystiteOre</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(120, 160, 220)</color>
+    </graphicData>
+    <building>
+      <mineableThing>RWSCO_Crystite</mineableThing>
+      <mineableYield>0.35</mineableYield>
+      <isResourceRock>true</isResourceRock>
+    </building>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+  </ThingDef>
+
+</Defs>

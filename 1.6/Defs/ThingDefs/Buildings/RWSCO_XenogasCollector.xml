@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Player-built 2x2 building placed ON a Xenogas Geyser tile.
+    PlaceWorker_OnXenogasGeyser enforces geyser placement at build time.
+    CompProperties_XenogasProducer feeds output into the colony xenogas network (Phase 1 C# component).
+    Costs Crystite only — no steel — reflecting RWSCO faction technology.
+  -->
+  <ThingDef>
+    <defName>RWSCO_XenogasCollector</defName>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <label>xenogas collector</label>
+    <description>Taps a xenogas geyser and feeds its output into the colony xenogas network. Requires electrical power to operate. Must be built directly on a xenogas geyser.</description>
+    <graphicData>
+      <texPath>Buildings/XenogasCollector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>2</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <size>(2,2)</size>
+    <selectable>true</selectable>
+    <designationCategory>Production</designationCategory>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <costList>
+      <RWSCO_Crystite>50</RWSCO_Crystite>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>600</WorkToBuild>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <placeWorkers>
+      <li>RWSCO.PlaceWorker_OnXenogasGeyser</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <electricalConsumption>-150</electricalConsumption>
+        <shortCircuitInRain>false</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="RWSCO.CompProperties_XenogasProducer">
+        <xenogasPerDay>50</xenogasPerDay>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>
